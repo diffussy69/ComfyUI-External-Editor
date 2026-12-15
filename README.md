@@ -8,7 +8,7 @@ place (in GIMP, *File > Overwrite*), then click Finalize.
 
 ## Install
 
-Clone or copy this folder into `ComfyUI/custom_nodes/` and restart ComfyUI:
+Clone this repo into `ComfyUI/custom_nodes/` and restart ComfyUI:
 
 ```text
 custom_nodes/comfyui-external-editor/
