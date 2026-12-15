@@ -74,7 +74,8 @@ The node checks the usual install locations (GIMP 2.10 and 3, Krita, under
   tell when you're done. That's why you click Finalize.
 - **The queue is blocked while you edit.** The node holds the execution thread
   until you finalize, stop, or hit the timeout.
-  <img width="263" height="557" alt="image" src="https://github.com/user-attachments/assets/35c61527-bdc5-4422-babd-94c6fd2806cb" />
+
+   <img width="263" height="557" alt="image" src="https://github.com/user-attachments/assets/35c61527-bdc5-4422-babd-94c6fd2806cb" />
 
 
 ## Security
