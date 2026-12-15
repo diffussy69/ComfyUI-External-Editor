@@ -19,6 +19,8 @@ custom_nodes/comfyui-external-editor/
 
 The node appears as **External Editor (Pause & Edit)** under `image/editing`.
 No extra dependencies.
+<img width="458" height="502" alt="image" src="https://github.com/user-attachments/assets/78d6d9e1-ad85-4739-8fd0-8ed62869ba0e" />
+
 
 ## Usage
 
